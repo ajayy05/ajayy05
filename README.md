@@ -32,8 +32,8 @@ A Python and Streamlit-based application designed to simplify data importing, cl
 
 Bachelor of Computer Applications (BCA)  
 Government Holkar Science College, Indore  
-Expected Graduation: 2027
+Graduation: 2027
 
 ### Connect With Me
 
-LinkedIn: Add your LinkedIn profile URL
+LinkedIn: https://www.linkedin.com/in/ajay-dhangar-563b65370?utm_source=share_via&utm_content=profile&utm_medium=member_android
