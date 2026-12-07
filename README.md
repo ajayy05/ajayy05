@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Ajay Dhangar
 
-<!--
-**ajayy05/ajayy05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | BCA Student
 
-Here are some ideas to get you started:
+I am an aspiring Data Analyst with a strong interest in data analysis, business intelligence, and data-driven decision-making.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- Programming: Python
+- Libraries: NumPy, Pandas, Matplotlib, Seaborn
+- Database: MySQL
+- Visualization: Power BI
+- Application Development: Streamlit
+- Spreadsheet: Microsoft Excel
+
+### Areas of Interest
+
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Business Intelligence
+- Dashboard Development
+- Business Insights
+
+### Featured Project
+
+**Data Analytics Automation Tool**
+
+A Python and Streamlit-based application designed to simplify data importing, cleaning, visualization, analysis, and reporting.
+
+### Education
+
+Bachelor of Computer Applications (BCA)  
+Government Holkar Science College, Indore  
+Expected Graduation: 2027
+
+### Connect With Me
+
+LinkedIn: Add your LinkedIn profile URL
